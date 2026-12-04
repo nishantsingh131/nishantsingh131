@@ -1,19 +1,19 @@
-<p align="center"><img src="assets/header.svg" width="100%" alt="Nishant Kumar Singh, Senior Embedded Software Engineer, Automotive Audio"></p>
+<p align="center"><img src="header.svg" width="100%" alt="Nishant Kumar Singh, Senior Embedded Software Engineer, Automotive Audio"></p>
 
 <p align="center">
 <a href="https://www.linkedin.com/in/nishant-singh-b12895179/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
 <a href="mailto:nishantkumarsingh131@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
-<p align="center"><img src="assets/terminal.svg" width="100%" alt="Terminal introduction"></p>
+<p align="center"><img src="terminal.svg" width="100%" alt="Terminal introduction"></p>
 
 ## 👨‍💻 About Me
 
 Senior Embedded Software Engineer with 5+ years of software experience, building production software for automotive embedded systems. I specialize in audio subsystems on Qualcomm Snapdragon automotive SoCs: BSP bring-up, middleware integration and system-level validation.
 
-<p align="center"><img src="assets/impact.svg" width="100%" alt="5+ years, 30% faster audio bring-up, 40% better pipeline stability, 300+ articles reviewed"></p>
+<p align="center"><img src="impact.svg" width="100%" alt="5+ years, 30% faster audio bring-up, 40% better pipeline stability, 300+ articles reviewed"></p>
 
-<p align="center"><img src="assets/pipeline.svg" width="100%" alt="Audio stack"></p>
+<p align="center"><img src="pipeline.svg" width="100%" alt="Audio stack"></p>
 
 ## 🛠️ Tech Stack
 
@@ -37,7 +37,7 @@ Senior Embedded Software Engineer with 5+ years of software experience, building
 
 ## 💼 Experience
 
-<p align="center"><img src="assets/timeline.svg" width="100%" alt="Career timeline"></p>
+<p align="center"><img src="timeline.svg" width="100%" alt="Career timeline"></p>
 
 ### Senior Software Engineer, Embedded Systems · Stellantis (FCA Group)
 `Oct 2021 – Present` · Hyderabad, India
